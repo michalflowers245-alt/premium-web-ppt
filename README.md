@@ -6,7 +6,7 @@
 
 **让好设计，有章可循。**
 
-[在线展示网站](https://michalflowers245-alt.github.io/premium-web-ppt/) · [安装与使用](#安装与使用) · [六组原创案例](#六组原创案例) · [十种风格方向](#十种风格方向) · [200站参考档案](references/source-index.md) · [下载 v1.0.1](https://github.com/michalflowers245-alt/premium-web-ppt/releases/tag/v1.0.1)
+[在线展示网站](https://michalflowers245-alt.github.io/premium-web-ppt/) · [安装与使用](#安装与使用) · [六组原创案例](#六组原创案例) · [十种风格方向](#十种风格方向) · [200站参考档案](references/source-index.md) · [更新记录](CHANGELOG.md) · [贡献规范](CONTRIBUTING.md) · [GitHub设计参考](DESIGN_REFERENCES.md) · [下载 v1.0.1](https://github.com/michalflowers245-alt/premium-web-ppt/releases/tag/v1.0.1)
 
 **有章（premium-web-ppt）** 是一个面向 Codex 的视觉设计 Skill。它将官网参考中的构图、字体、留白、图像和节奏，整理成网页与PPT的制作规则。
 
