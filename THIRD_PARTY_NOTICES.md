@@ -244,3 +244,7 @@
 | 198 | JPMorgan Private Bank | [JPMorgan Private Bank](https://privatebank.jpmorgan.com/apac/cn/home) |
 | 199 | Julius Baer | [Julius Baer](https://www.juliusbaer.com/international/en/) |
 | 200 | Soho House | [Soho House](https://www.sohohouse.com/en-us/) |
+
+## 当前公开再分发权状态复核（2026-12-08）
+
+本仓库默认分支目前仍公开托管200站索引、20张由第三方官网截图组成的图集和原材料内容片段。当前文档能说明来源与MIT范围，但没有逐项提供允许在GitHub重新发布截图/原材料的授权记录，因此再分发许可状态未核实。材料仍可公开下载；本说明不授予许可。请先确认原材料提供者及各素材权利人的相应授权；若无法确认，未来公开更新应移除或替换未获授权的截图和内容片段。原有图集与分析文件在本次复核中没有修改。
